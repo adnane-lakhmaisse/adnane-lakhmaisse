@@ -1,5 +1,6 @@
 <div align="center">
 
+
 # 👋 Hey there, I'm Adnane Lakhmaisse
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=38BDF8&center=true&vCenter=true&width=940&lines=Full+Stack+Developer+%F0%9F%92%BB;React+%26+Node.js+Specialist+%E2%9A%A1;Open+Source+Enthusiast+%F0%9F%8C%9F;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
