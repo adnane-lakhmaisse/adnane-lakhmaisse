@@ -1,123 +1,202 @@
 <div align="center">
-  <h1>Hello, I'm Adnane.</h1>
-  <p><strong>Junior Full-Stack Developer · Email Marketing Operations</strong></p>
-  <p>Building digital solutions, learning through practice, and improving one project at a time.</p>
-  <p>Tangier, Morocco</p>
-  <p>
-    <a href="https://github.com/adnane-lakhmaisse">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/adnane-lakhmaiss">LinkedIn</a> ·
-    <a href="mailto:adnanlakhmiss@icloud.com">Email</a>
-  </p>
+
+<br>
+
+<sub>HELLO, I'M ADNANE</sub>
+
+# Adnane Lakhmaisse
+
+**Junior Full-Stack Developer & Email Marketing Specialist**
+
+Building digital experiences, one project at a time, and getting better every day.
+
+Tangier, Morocco
+
+<br>
+
+[GitHub](https://github.com/adnane-lakhmaisse) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/adnane-lakhmaiss) &nbsp;·&nbsp; [Email](mailto:adnanlakhmiss@icloud.com)
+
+<br>
+
 </div>
+
+---
 
 ## About
 
-I'm a junior Full-Stack Developer from Tangier, Morocco, with a background in Digital Development and professional experience in email marketing operations.
+I'm a junior full-stack developer with a background in Digital Development from ISTA, and hands-on experience in web development through an internship at Europcar Maroc, where I worked on an internal fleet management application.
 
-My development experience includes building web interfaces and contributing to an internal fleet management application. In email marketing, I work with domain preparation, campaign execution, deliverability monitoring, and performance analysis.
+Since January 2026, I've also worked in email marketing operations, handling domain configuration, warm-up, campaign execution and deliverability monitoring. That work taught me how digital infrastructure behaves in the real world, and it shapes how I think about the products I build.
 
-I’m interested in creating useful web applications and strengthening my skills through practical work, collaboration, and continuous learning.
+I'm focused on strengthening my foundations in React, Next.js and TypeScript, building personal projects, and learning alongside experienced developers.
 
-## Two sides of my work
+---
 
-**01 — Web development**
+## Two sides of one profile
 
-- Frontend interfaces and modern web applications
-- Backend development and REST APIs
-- Database integration and SQL performance improvements
-- Personal and practical projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**02 — Email marketing operations**
+**01 · Web Development**
 
-- Domain configuration and warm-up
-- Campaign preparation and execution
-- Deliverability and bounce monitoring
-- Campaign performance analysis
+Frontend interfaces<br>
+Backend and REST APIs<br>
+Database integration<br>
+Modern web applications<br>
+Personal and practical projects
 
-These experiences give me a growing understanding of both how digital products are built and how digital communication works in practice.
+</td>
+<td width="50%" valign="top">
 
-## Technologies
+**02 · Email Marketing Operations**
 
-**Frontend**  
-HTML, CSS, JavaScript, TypeScript, React, Next.js
+Domain configuration and warm-up<br>
+Campaign preparation and execution<br>
+Deliverability monitoring<br>
+Performance analysis<br>
+Bounce and delivery follow-up
 
-**Backend**  
-Node.js, Express.js, PHP, Laravel, REST APIs
+</td>
+</tr>
+</table>
 
-**Databases**  
-MySQL, SQL Server, MongoDB, PostgreSQL, Supabase
+Building products and understanding how messages reach people are two halves of the same craft.
 
-**UI & visualization**  
-Tailwind CSS, Bootstrap, Material UI, Chart.js, ECharts
+---
 
-**Tools & workflow**  
-Git, GitHub, Postman, VS Code, Vercel
+## Stack
+
+<table>
+<tr><td width="140"><sub>FRONTEND</sub></td><td>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark">
+  <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light">
+</picture>
+
+</td></tr>
+<tr><td><sub>BACKEND</sub></td><td>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,php,laravel&theme=dark">
+  <img alt="Node.js, Express, PHP, Laravel" src="https://skillicons.dev/icons?i=nodejs,express,php,laravel&theme=light">
+</picture>
+
+</td></tr>
+<tr><td><sub>DATABASES</sub></td><td>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark">
+  <img alt="MySQL, MongoDB" src="https://skillicons.dev/icons?i=mysql,mongodb&theme=light">
+</picture>
+
+SQL Server · PostgreSQL and Supabase (project exposure)
+
+</td></tr>
+<tr><td><sub>UI & DATA VIZ</sub></td><td>
+
+Material UI · shadcn/ui · Chart.js · ECharts
+
+</td></tr>
+<tr><td><sub>TOOLS</sub></td><td>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark">
+  <img alt="Git, GitHub, Postman, VS Code, Vercel" src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=light">
+</picture>
+
+</td></tr>
+</table>
+
+---
 
 ## Selected projects
 
-### NutriFlex
-A nutrition and sports platform concept with product browsing, shopping, and administration features.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Next.js` · `Express.js` · `MySQL` · `Tailwind CSS` · `shadcn/ui`
+**Personal Portfolio**<br>
+<sub>My development journey, skills and projects in one place.</sub><br><br>
+Next.js · React · TypeScript · Tailwind CSS<br>
+<sub>Status: in progress</sub>
 
-### SendIQ
-A personal project exploring email campaign analytics, performance monitoring, and data visualization.
+</td>
+<td width="50%" valign="top">
 
-`Next.js` · `React` · `MongoDB` · `TypeScript`
+**NutriFlex**<br>
+<sub>Nutrition and sports platform with product browsing, shopping and an admin area.</sub><br><br>
+Next.js · Express.js · MySQL · Tailwind CSS · shadcn/ui<br>
+<sub>Status: personal project</sub>
 
-### Gifty
-A digital loyalty SaaS concept exploring QR codes, NFC, and Apple Wallet integration.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-`Next.js` · `React` · `Supabase` · `PostgreSQL`
+**SendIQ**<br>
+<sub>Exploring email campaign analytics, performance monitoring and data visualization.</sub><br><br>
+Next.js · React · MongoDB · TypeScript<br>
+<sub>Status: personal project</sub>
 
-### Personal Developer Portfolio
-A portfolio project for sharing my development journey, projects, and professional background.
+</td>
+<td width="50%" valign="top">
 
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS`
+**Gifty**<br>
+<sub>Digital loyalty SaaS concept using QR codes, NFC and Apple Wallet.</sub><br><br>
+Next.js · React · Supabase · PostgreSQL<br>
+<sub>Status: concept in development</sub>
+
+</td>
+</tr>
+</table>
+
+<sub>Repository links are added project by project as each one goes public.</sub>
+
+---
 
 ## Experience
 
-**Email Marketing Agent · Cloud Marketing Hub**  
-*Tanger, Morocco · January 2026 – Present*
+**Email Marketing Agent** · Cloud Marketing Hub, Tangier<br>
+<sub>January 2026 – Present</sub><br>
+Domain configuration and warm-up, campaign execution, deliverability and bounce monitoring, performance analysis.
 
-- Prepare domains and support warm-up processes for email operations.
-- Prepare and execute campaigns according to objectives and sending volumes.
-- Monitor deliverability, bounces, and campaign performance.
-- Follow up on technical delivery issues and analyze open and click rates.
-
-**Web Development Intern · Europcar Maroc**  
-*Casablanca, Morocco · April 2025 – May 2025*
-
-- Contributed to dashboard interfaces for an internal fleet management application.
-- Worked on views for vehicles, maintenance, and contract information.
-- Collaborated with the business team on SQL performance improvements.
-- Contributed to usability improvements.
-
-`React.js` · `Next.js` · `Express.js` · `SQL Server` · `Tailwind CSS` · `MUI` · `Chart.js` · `ECharts`
+**Web Development Intern** · Europcar Maroc, Casablanca<br>
+<sub>April – May 2025</sub><br>
+Fleet management dashboards, vehicle, maintenance and contract interfaces, and SQL performance improvements with the business team.<br>
+<sub>React.js · Next.js · Express.js · SQL Server · Tailwind CSS · MUI · Chart.js · ECharts</sub>
 
 ## Education
 
-**Specialized Technician Diploma in Digital Development**  
-ISTA — Institut Spécialisé de Technologie Appliquée · 2023–2025  
-Specialization in Web Development · PIE Certificate
+**Specialized Technician Diploma in Digital Development** · ISTA<br>
+<sub>2023 – 2025 · Web Development</sub>
 
-**Baccalaureate in Life and Earth Sciences**  
-Lycée Moulay Rchid · 2022–2023
+**Baccalaureate in Life and Earth Sciences** · Lycée Moulay Rchid<br>
+<sub>2022 – 2023</sub>
 
-## Currently learning
+---
 
-- Advanced React and Next.js
-- TypeScript and code organization
-- Backend development and API architecture
-- Database design and optimization
-- Application security and performance
+## Currently focused on
 
-## Let’s connect
+React and Next.js in depth<br>
+TypeScript and cleaner code organization<br>
+Backend development and API architecture<br>
+Database design<br>
+Building reliable, useful digital products
 
-I’m open to junior developer opportunities, internships, collaborative projects, and open-source contributions.
+---
 
-<p>
-  <a href="https://github.com/adnane-lakhmaisse">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/adnane-lakhmaiss">LinkedIn</a> ·
-  <a href="mailto:adnanlakhmiss@icloud.com">Email</a>
-</p>
+<div align="center">
+
+<br>
+
+### Interested in building something meaningful together?
+
+<br>
+
+[GitHub](https://github.com/adnane-lakhmaisse) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/adnane-lakhmaiss) &nbsp;·&nbsp; [Email](mailto:adnanlakhmiss@icloud.com)
+
+<br>
+
+</div>
