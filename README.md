@@ -1,181 +1,177 @@
-<div align="center">
+ <div align="center">
 
+# Adnane Lakhmaisse
 
-# 👋 Hey there, I'm Adnane Lakhmaisse
+### Full-Stack Developer · Email Marketing Specialist
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=38BDF8&center=true&vCenter=true&width=940&lines=Full+Stack+Developer+%F0%9F%92%BB;React+%26+Node.js+Specialist+%E2%9A%A1;Open+Source+Enthusiast+%F0%9F%8C%9F;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
+Building modern digital experiences and reliable email communication systems.
 
-</div>
+[Portfolio](#) · [LinkedIn](https://www.linkedin.com/in/adnane-lakhmaiss) · [Email](mailto:adnanlakhmiss@icloud.com)
 
-<div align="center">
-  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adnanlakhmiss@icloud.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adnane-lakhmisse)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/guizmo__x)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/duPazKBXE)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/guizmo_x)
+<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=adnane-lakhmaisse&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=8B9BB4&center=true&vCenter=true&width=650&lines=Building+modern+web+experiences.;Engineering+with+React+%26+Next.js.;Optimizing+email+deliverability.;Turning+ideas+into+digital+products." alt="Introduction" />
 
-</div>
+<br/>
 
----
-
-## 🎯 About Me
-
-```javascript
-const adnane = {
-    location: "Beni Mellal, Morocco 🇲🇦",
-    role: "Full Stack Developer",
-    currentFocus: "Building scalable web applications",
-    learning: ["Next.js", "TypeScript", "Advanced React Patterns"],
-    interests: ["Clean Code", "UI/UX Design", "Open Source"],
-    motto: "Code with passion, build with purpose 🚀",
-    
-    workingOn: {
-        frontend: "Modern React applications with exceptional UX",
-        backend: "RESTful APIs with Node.js & Express",
-        database: "MongoDB & MySQL optimization"
-    },
-    
-    collaboration: {
-        openTo: ["Open source projects", "Creative web solutions", "Innovative ideas"],
-        helpWith: ["Performance optimization", "UI/UX improvements", "Code reviews"]
-    }
-};
-```
-
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-### 💎 Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
-
-### 🎨 Styling & UI
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### ⚙️ Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🚀 Deployment & Tools
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 📊 Data Visualization
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chart.js&logoColor=white)
+<img src="https://komarev.com/ghpvc/?username=adnane-lakhmaisse&style=flat&color=64748b&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## About
+
+I'm Adnane, a developer from **Tanger, Morocco**, passionate about building modern web applications, solving technical problems, and creating meaningful digital experiences.
+
+My experience combines **Full-Stack Web Development** and **Email Marketing Operations**, giving me a perspective that connects software engineering, infrastructure, and digital communication.
+
+Currently, I'm focused on developing my engineering skills, building personal projects, and exploring modern technologies.
+
+- Building responsive and scalable web applications.
+- Developing frontend experiences with React and Next.js.
+- Working with backend APIs, databases, and application architecture.
+- Managing email campaigns, domain configuration, and deliverability.
+- Continuously improving through hands-on projects and learning.
+
+---
+
+## What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Software Development
+
+Building modern, performant, and user-focused web applications.
+
+- Frontend architecture
+- Full-stack development
+- REST API development
+- Database integration
+- UI/UX implementation
+- Performance and security
+
+</td>
+<td width="50%" valign="top">
+
+### Email Marketing
+
+Working on the technical and operational side of email campaigns.
+
+- Domain configuration
+- Domain warm-up
+- Email deliverability
+- Campaign preparation and sending
+- Bounce and delivery monitoring
+- Campaign performance analysis
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-161616?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161616?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-161616?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-161616?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161616?style=flat-square&logo=css3&logoColor=1572B6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-161616?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![MUI](https://img.shields.io/badge/MUI-161616?style=flat-square&logo=mui&logoColor=007FFF)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-161616?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-161616?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-161616?style=flat-square&logo=php&logoColor=777BB4)
+![Laravel](https://img.shields.io/badge/Laravel-161616?style=flat-square&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-161616?style=flat-square&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-161616?style=flat-square&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161616?style=flat-square&logo=postgresql&logoColor=4169E1)
+![SQL Server](https://img.shields.io/badge/SQL_Server-161616?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927)
+
+### Tools & Infrastructure
+
+![Git](https://img.shields.io/badge/Git-161616?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161616?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-161616?style=flat-square&logo=postman&logoColor=FF6C37)
+![Vercel](https://img.shields.io/badge/Vercel-161616?style=flat-square&logo=vercel&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-161616?style=flat-square&logo=cloudflare&logoColor=F38020)
+![Supabase](https://img.shields.io/badge/Supabase-161616?style=flat-square&logo=supabase&logoColor=3FCF8E)
+
+### Email Marketing & Deliverability
+
+![Email Marketing](https://img.shields.io/badge/Email_Marketing-161616?style=flat-square&logo=gmail&logoColor=EA4335)
+![DNS](https://img.shields.io/badge/DNS_Configuration-161616?style=flat-square&logo=cloudflare&logoColor=F38020)
+![SPF](https://img.shields.io/badge/SPF-161616?style=flat-square)
+![DKIM](https://img.shields.io/badge/DKIM-161616?style=flat-square)
+![DMARC](https://img.shields.io/badge/DMARC-161616?style=flat-square)
+
+---
+
+## Selected Projects
+
+### NutriFlex
+A nutrition and sports platform designed to connect users with nutritional products and a streamlined shopping experience.
+
+**Stack:** Next.js · Express.js · MySQL · Tailwind CSS
+
+### SendIQ
+An email analytics platform focused on campaign performance, reporting, and actionable insights.
+
+**Stack:** Next.js · MongoDB · Analytics · Email Infrastructure
+
+### Developer Portfolio
+A modern personal portfolio focused on visual identity, interactive experiences, accessibility, and performance.
+
+**Stack:** Next.js · TypeScript · React · Tailwind CSS
+
+---
+
+## Currently Exploring
+
+- Advanced React and Next.js architecture.
+- TypeScript and scalable application design.
+- Backend engineering and API security.
+- Modern SaaS architecture and product development.
+- Email infrastructure and deliverability optimization.
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adnane-lakhmaisse&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF&count_private=true&include_all_commits=true" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=adnane-lakhmaisse&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
 
-</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adnane-lakhmaisse&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Stats"/>
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=adnane-lakhmaisse&hide_border=true&theme=transparent" alt="GitHub Streak"/>
 
-<div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnane-lakhmaisse&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF&langs_count=8" />
-<img width="49%" src="https://github-contributor-stats.vercel.app/api?username=adnane-lakhmaisse&limit=5&theme=tokyonight&hide_border=true&background=0D1117&title_color=38BDF8&text_color=FFFFFF&combine_all_yearly_contributions=true" />
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnane-lakhmaisse&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top Languages"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## Let's Connect
 
-<div align="center">
-  
-<img src="https://github-profile-trophy.vercel.app/?username=adnane-lakhmaisse&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7&title=Commits,Repositories,Stars,Followers,PullRequest,Issues,Reviews" />
+I'm always interested in connecting with developers, exploring new technologies, and collaborating on meaningful projects.
 
-</div>
-
----
-
-## 📈 Contribution Graph
+Whether it's a web application, a SaaS product, or an email marketing challenge, I'm open to exchanging ideas and creating something valuable.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adnane-lakhmaisse&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161616?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/adnane-lakhmaiss)
+[![Email](https://img.shields.io/badge/Email-Contact-161616?style=flat-square&logo=gmail)](mailto:adnanlakhmiss@icloud.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-161616?style=flat-square&logo=github)](https://github.com/adnane-lakhmaisse)
 
-</div>
+<br/>
 
----
-
-## 💭 Dev Wisdom
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true)
-
-</div>
-
----
-
-## 🤝 Let's Connect & Collaborate
-
-<div align="center">
-
-### I'm always excited to work on innovative projects and connect with fellow developers!
-
-🔹 **Open for:** Freelance Projects | Collaborations | Open Source Contributions  
-🔹 **Specializing in:** Full Stack Development | React Ecosystems | Modern Web Apps  
-🔹 **Passionate about:** Clean Code | User Experience | Performance Optimization
-
-</div>
-
----
-
-## ☕ Support My Work
-
-<div align="center">
-
-If you find my projects helpful or enjoy my work, consider buying me a coffee! ☕
-
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/AdnaneLakhmaisse)
-
-Your support helps me create more awesome open-source projects! 🚀
-
-</div>
-
----
-
-<div align="center">
-
-### ⭐️ From [adnane-lakhmaisse](https://github.com/adnane-lakhmaisse) with 💙
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=70" />
-
-**Made with ❤️ and lots of ☕ | Keep coding, keep creating! 🚀**
+**Designed with simplicity. Built with purpose.**
 
 </div>
