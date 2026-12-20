@@ -113,47 +113,106 @@ Material UI · shadcn/ui · Chart.js · ECharts
 
 ## Selected projects
 
+A curated look at projects I've built, explored, and am currently developing.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Personal Portfolio**<br>
-<sub>My development journey, skills and projects in one place.</sub><br><br>
-Next.js · React · TypeScript · Tailwind CSS<br>
-<sub>Status: in progress</sub>
+<img src="assets/projects/a-portfolio.svg" alt="Illustrative cover for the personal portfolio project" width="100%">
+
+**01 · Personal Portfolio**
+
+A multilingual developer portfolio presenting my work, experience, skills and ongoing learning.
+
+<sub>Next.js · React · TypeScript · Tailwind CSS</sub>
+
+<sub><strong>Status:</strong> Active portfolio project · implementation details documented in the repository</sub>
+
+[View repository](https://github.com/adnane-lakhmaisse/A-portfolio)
 
 </td>
 <td width="50%" valign="top">
 
-**NutriFlex**<br>
-<sub>Nutrition and sports platform with product browsing, shopping and an admin area.</sub><br><br>
-Next.js · Express.js · MySQL · Tailwind CSS · shadcn/ui<br>
-<sub>Status: personal project</sub>
+<img src="assets/projects/optistock.svg" alt="Illustrative cover for OptiStock inventory management" width="100%">
+
+**02 · OptiStock**
+
+An inventory management application with product and category records, transaction data and an overview of stock metrics.
+
+<sub>Next.js 16 · React 19 · TypeScript · Prisma · SQLite · Clerk · Tailwind CSS</sub>
+
+<sub><strong>Status:</strong> Public repository · active project</sub>
+
+[View repository](https://github.com/adnane-lakhmaisse/OptiStock)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**SendIQ**<br>
-<sub>Exploring email campaign analytics, performance monitoring and data visualization.</sub><br><br>
-Next.js · React · MongoDB · TypeScript<br>
-<sub>Status: personal project</sub>
+<img src="assets/projects/nutriflex.svg" alt="Illustrative cover for NutriFlex sports nutrition platform" width="100%">
+
+**03 · NutriFlex**
+
+A sports nutrition web platform covering product discovery, a shopping cart workflow and a secured administration area.
+
+<sub>Next.js · Express.js · MySQL · shadcn/ui · Magic UI · Tailwind CSS</sub>
+
+<sub><strong>Status:</strong> Portfolio project · source repository is private</sub>
+
+[Private repository](https://github.com/adnane-lakhmaisse/Nutriflex)
 
 </td>
 <td width="50%" valign="top">
 
-**Gifty**<br>
-<sub>Digital loyalty SaaS concept using QR codes, NFC and Apple Wallet.</sub><br><br>
-Next.js · React · Supabase · PostgreSQL<br>
-<sub>Status: concept in development</sub>
+<img src="assets/projects/sendiq.svg" alt="Concept cover for SendIQ email analytics platform" width="100%">
+
+**04 · SendIQ**
+
+An email analytics platform concept exploring campaign performance, engagement metrics and deliverability insights.
+
+<sub>Planned stack: React / Next.js · Node.js · MongoDB</sub>
+
+<sub><strong>Status:</strong> In progress · planned capabilities, not presented as completed features</sub>
+
+<sub>Repository: not publicly available</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/projects/gifty.svg" alt="Concept cover for Gifty digital loyalty platform" width="100%">
+
+**05 · Gifty**
+
+A digital loyalty SaaS concept for local merchants, exploring QR/NFC-based reward journeys and Apple Wallet integration.
+
+<sub>Intended stack: Next.js 15 · React 19 · Supabase · PostgreSQL</sub>
+
+<sub><strong>Status:</strong> Concept in progress · intended product direction</sub>
+
+<sub>Repository: not publicly available</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/projects/europcar.svg" alt="Illustrative cover for Europcar fleet management internship" width="100%">
+
+**06 · Europcar Maroc**
+
+Internship contribution to an internal fleet management system, including dashboards for vehicles, maintenance and contracts, with collaboration on SQL performance and user experience.
+
+<sub>React.js · Next.js · Express.js · SQL Server · Chart.js · Recharts · ECharts · Tailwind CSS · MUI</sub>
+
+<sub><strong>Status:</strong> Completed internship · April 2025 · source and internal screenshots are confidential</sub>
 
 </td>
 </tr>
 </table>
 
-<sub>Repository links are added project by project as each one goes public.</sub>
-
+<sub>Visual note: These original SVG covers are illustrative portfolio artwork, not screenshots of live applications. Repository and implementation status is stated per project. No demo links are shown because no public live demo URL has been verified.</sub>
 ---
 
 ## Experience
